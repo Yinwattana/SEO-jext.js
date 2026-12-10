@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "edition": "SEO only",
+  "freshNpmCi": "passed",
+  "productionBuild": "passed",
+  "typeScript": "passed",
+  "unitTests": {
+    "passed": 9,
+    "failed": 0
+  },
+  "seoHttp": {
+    "checks": 55,
+    "failures": 0,
+    "staticMetadataVerifiedInHead": true,
+    "dynamicMetadataVerifiedInHead": true,
+    "productReadsShared": true,
+    "real404Verified": true,
+    "outageIsNot404": true,
+    "dynamicSocialImagesVerified": true,
+    "labelledSampleFallbackVerified": true,
+    "fixtureApiOnly": true,
+    "noLoginRequired": true,
+    "removedLoginRoutesVerified": true,
+    "canonicalRootVerified": true
+  },
+  "authenticationDependenciesRemoved": true,
+  "loginRoutesRemoved": true,
+  "databaseRequired": false,
+  "environmentFileRequiredLocally": false,
+  "staticAboutPagePrerendered": true,
+  "liveTeacherApiCheck": {
+    "status": 503,
+    "detail": "Live product API returned 503 during verification. Production SEO HTTP checks use a local fixture."
+  },
+  "visualBrowserChecksCompleted": false
+}
